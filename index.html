@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#18132b">
+<title>Viona World</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main class="game" aria-label="Viona World game">
+  <canvas id="map" aria-label="Tap the meadow to move. Tap a character or the gift to interact."></canvas>
+  <header class="hud">
+    <h1>VIONA <span>WORLD</span></h1>
+    <div class="tools">
+      <button id="hint" type="button" disabled>Bambi Hint</button><span id="score" aria-label="Keys">Keys <strong>0 / 7</strong></span>
+      <button id="sound" type="button" aria-pressed="false" aria-label="Toggle music">♫</button>
+    </div>
+  </header>
+  <div id="note" class="note" role="status" hidden>
+    <h2 id="note-title"></h2>
+    <p id="note-text"></p>
+  </div>
+  <p id="status" class="status" role="status">Find seven keys to open the Stranger Things gate.</p>
+  <dialog id="challenge" aria-labelledby="challenge-title">
+    <h2 id="challenge-title"></h2>
+    <p id="challenge-instructions"></p>
+    <div id="challenge-board"></div>
+    <p id="challenge-feedback" role="status"></p>
+    <div class="challenge-actions">
+      <button id="challenge-retry" type="button">Try again</button>
+      <button id="challenge-close" type="button">Back to Hawkins</button>
+    </div>
+  </dialog>
+  <audio id="music" src="soundtrack.mp3" preload="none" loop></audio>
+</main>
+</body>
+</html>
+
+
